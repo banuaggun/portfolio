@@ -120,5 +120,14 @@
     "url2":"https://github.com/banuaggun/currency-converter-flow", 
     "url3":"https://currency-converter-flow.vercel.app/", 
     "featured":true
+  }, 
+  {
+    "id":13, 
+    "image":"../images/coding/CozyWinter.png", 
+    "imagetext":"Cozy Winter Window Snowfall - Portfolio Banu Ağgün", 
+    "title":"Cozy Winter Window - Snowfall",
+    "subtitle":"Atmospheric winter window blending CSS art and Canvas.", 
+    "url3":"https://codepen.io/editor/banuaggun/pen/01a25597-ab8f-7c01-8e0e-4a85f7e26ff0", 
+    "featured":false
   }
 ]
